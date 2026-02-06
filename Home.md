@@ -3,7 +3,6 @@
 ## Page 1: Research
 
 
-
 When researching biopunk, it has been found that the genre is similar to cyberpunk, with corrupt governments working along with bad corporations to misuse bioengineering, but instead of cyberpunk where you replace body parts with machines that can be hacked and outdated and fail, this in biopunk is replaced with constantly evolving and genetically perfect duplicates.
 
 Whereas cyberpunk’s body modifications can be seen as something done by choice and be somewhat fit more into a person’s idea of what looks normal, biopunk body enhancements are more like a virus in the body, something going inside someone and giving that person the powers for a more biopunk world or becoming hellish gross creature that is unstoppable.
@@ -15,3 +14,40 @@ A very good example of biopunk is the game Scorn, with the art direction of this
 Examples of games or franchises that don’t particularly stick to the genre of biopunk as a whole but incorporate them are Warhammer and Baldur’s Gate 3 / DnD, these have a mixture of complex machinery and gross biology used for war, these would do perfectly in a biopunk world.
 
 Biopunk uses topics such as cloning and pandemics to explore deeper topics such as ethics, humanism and identity, and the world of biopunk as where your limbs could be retained and kept perfectly replicated as if they were brand new, but are able to be turned into a wall of unknown flesh is not something out of the question, as the great big bad of biopunk, either authority figure or a huge scary gross genetically engineered monster, they could turn you into a product of use in a biopunk world, this is something that could be shown in the game, with someone’s body being one of the main things you operate on in the game, their body could be like a big tree or a tall building, but somewhere you would be able to tell that they were once human.
+
+
+## Page 2: Level Design Questions
+
+
+1.) What type of game is this map for?
+The game is going to be focused around the city of Istanbul in a horror setting of biopunk with body horror and humans becoming gentically modified messes.
+
+2.) Explain the story behind the map? Why is the player here? What is the place/environment? What happened to the place before the player entered the environment?
+The map takes place in the future, but not too much of a distant future so the genre dosn't become a cross or more like a different genre, the player is there because they are one of the last remaining normal people, but even their body is starting to change and their body is becoming somewhat infected with viruses and they are forced to use them in order to progress.
+
+2a.) How do you plan to get this message across to the player?
+The city will have a layout so that the player knows what places to go, and with some areas having dangerous people/creatures, so the player is motivated to see what is forward.
+
+3.) What is the objective / goal of the map?
+The eye of the storm of virus came from Istanbul, so the player must progress to go inside The Blue Mosque and be able to cure themselves and start to cure the world, the player wont go inside the building in the game, but it will be showcased that going inside is the main goal and the end of the game.
+
+4.) What interactions will there be in the level?
+There will be some stealth areas where the player has to avoid horrifying creatures that used to be human, and if possible, the player will interact with some building that used to be a human via using the player's developing virus in order to open an area.
+
+5.) Have you started collecting reference of what you want the environment to look like? Give detail and definition.
+The game will go for a more overgrown look to turkey, while having some buildings that are more dark and like a dead tree, with lighting either being bright orange or light green and the city of Istanbul is still slightly recognisable but has the horror aspects of biopunk.
+
+5a.) Describe what you want to portray in terms of the feel of the map and atmosphere.
+The game will feel bleak and very gross, much like in terms of dark fantasy, with some inspiration being pulled from alien.
+
+5b.) How will you create an interesting puzzle in this environment? What are you taking inspiration from for puzzle design?
+The puzzle could be more on how you get around the creatures safley while being unable to use any weapons of your own, however if possible, there will be one area that is blocked off until the player finds out how to unblock it, and they have to work out that they have to interact with a genetically modified human corpse as a way to progress, as this would be a good way to show horror and make the player feel uncomfortable.
+
+6.) How are you going to give the premade rewards to the player in the map? Be specific and explain how they will relate to the players upcoming task
+At some point in the game, the player's virus is increased and they get some enhancement on their body that allows them to interact with the world more, while not exactly a nice reward, it will show that the player has progressed.
+
+7.) What is the time of day in the map? How does this effect game play?
+The time of the day could be a cloudy/misty midday, helping set the creepy atmosphere, however the weather wont effect gameplay much.
+
+8.) What techniques are you going to use to direct the player around the level?
+The player sees The Blue Mosque from a distance, and their goal is to get through there, the player will go through alleyways that are not blocked off, and walking along vines/flesh to get elevation and walk on roofs due to being unable to progress on ground in some areas, and the correct way to go will be made clear by objects blocking some ways.
