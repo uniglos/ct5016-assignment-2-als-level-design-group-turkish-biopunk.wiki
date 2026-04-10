@@ -51,3 +51,15 @@ The time of the day could be a cloudy/misty midday, helping set the creepy atmos
 
 8.) What techniques are you going to use to direct the player around the level?
 The player sees The Blue Mosque from a distance, and their goal is to get through there, the player will go through alleyways that are not blocked off, and walking along vines/flesh to get elevation and walk on roofs due to being unable to progress on ground in some areas, and the correct way to go will be made clear by objects blocking some ways.
+
+## Page 3: Level 1 Concept Breakdown
+
+Based upon research on biopunk and third person narritive games, a lot of those types of games have a show dont tell philosphy, with enviromental storytelling often doing more of the work than any cutscenes and dialogue, even if the enviromental storytelling is more subtle, unless the player is purposfully invested and is going looking for that.
+These types of games also have a lot of downtime or breaks between the types of gameplay, for example one part will be more puzzle heavy, another part will be more combat / stealth heavy, with puzzle parts then not continuing until the combat / stealth parts are completed, with that pattern repeating so the game dosnt get stale and the player dosnt get tired doing one thing.
+
+<img width="2186" height="925" alt="image" src="https://github.com/user-attachments/assets/8f3cf695-c03f-41ee-94d0-3eccc4041fab" />
+
+Here is a node map of the level with plans for it to be expanded upon.
+Gameplay wise, the puzzle barrier is empty of any threats as its the start of the level and the area itself is designed for the player to look around where they can see the level's storytelling and the puzzle, then there will be a combat section, and then the level will end with a puzzle or a brief platforming segment that won't be too difficalt due to the framework movement and mechanics given.
+Decoration wise, there will be some buildings to make it look like a city, and the barrier and giant building at the back will be more old fashioned istanbul temple / tower like archetecture, with water and a bridge expanding to another part of the city, which the player won't be able to go to, just for decoration.
+Also, there will be broken cars at the starting area to act as a barrier to that bridge, and biopunk overgrown plants in another area to act as a barrier there, as the plants will be like fuel for the city, and these act both as enviromental story telling and as a way to guide the player to where they should go.
