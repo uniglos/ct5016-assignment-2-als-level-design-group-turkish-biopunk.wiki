@@ -58,7 +58,7 @@ Based upon research on biopunk and third person narritive games, a lot of those 
 
 These types of games also have a lot of downtime or breaks between the types of gameplay, for example one part will be more puzzle heavy, another part will be more combat / stealth heavy, with puzzle parts then not continuing until the combat / stealth parts are completed, with that pattern repeating so the game dosnt get stale and the player dosnt get tired doing one thing.
 
-<img width="2186" height="925" alt="image" src="https://github.com/user-attachments/assets/8f3cf695-c03f-41ee-94d0-3eccc4041fab" />
+<img width="2183" height="921" alt="image" src="https://github.com/user-attachments/assets/8c0956eb-9318-46d4-8588-5507285319f7" />
 
 Here is a node map of the level with plans for it to be expanded upon.
 Gameplay wise, the puzzle barrier is empty of any threats as its the start of the level and the area itself is designed for the player to look around where they can see the level's storytelling and the puzzle, then there will be a combat section, and then the level will end with a puzzle or a brief platforming segment that won't be too difficalt due to the framework movement and mechanics given.
