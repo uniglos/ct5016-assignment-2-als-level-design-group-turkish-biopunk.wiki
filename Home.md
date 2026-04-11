@@ -66,3 +66,9 @@ Gameplay wise, the puzzle barrier is empty of any threats as its the start of th
 Decoration wise, there will be some buildings to make it look like a city, and the barrier and giant building at the back will be more old fashioned istanbul temple / tower like archetecture, with water and a bridge expanding to another part of the city, which the player won't be able to go to, just for decoration.
 
 Also, there will be broken cars at the starting area to act as a barrier to that bridge, and biopunk overgrown plants in another area to act as a barrier there, as the plants will be like fuel for the city, and these act both as enviromental story telling and as a way to guide the player to where they should go.
+
+<img width="1571" height="666" alt="image" src="https://github.com/user-attachments/assets/caa3698c-5c28-438c-b6c6-923919aa5ad1" />
+
+Here is a topdown view of the level that is still in progress, at the moment of working on it, it has not got any verticality, with methods of verticality or puzzle elements will be added into the level via feedback from playtesting
+
+Page 4: Level 1 Playtesting (Part 1)
