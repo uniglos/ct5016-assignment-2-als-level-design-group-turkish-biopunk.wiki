@@ -69,6 +69,8 @@ Also, there will be broken cars at the starting area to act as a barrier to that
 
 <img width="1571" height="666" alt="image" src="https://github.com/user-attachments/assets/caa3698c-5c28-438c-b6c6-923919aa5ad1" />
 
-Here is a topdown view of the level that is still in progress, at the moment of working on it, it has not got any verticality, with methods of verticality or puzzle elements will be added into the level via feedback from playtesting
+Here is a topdown view of the level that is still in progress, at the moment of working on it, it has not got any verticality, with methods of verticality or puzzle elements will be added into the level via feedback from playtesting.
+
+Some decorations, such as the overgrown plants wern't added due to time constraints, and the barriers were added as a way to work out the scalre of the player's height with objects and how high they can jump to interact with stuff before something is too tall, and are an additinoal way to guide the player, these will be removed.
 
 ## Page 4: Level 1 Playtesting (Part 1)
