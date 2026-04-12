@@ -74,3 +74,13 @@ Here is a topdown view of the level that is still in progress, at the moment of 
 Some decorations, such as the overgrown plants wern't added due to time constraints, and the barriers were added as a way to work out the scalre of the player's height with objects and how high they can jump to interact with stuff before something is too tall, and are an additinoal way to guide the player, these will be removed.
 
 ## Page 4: Level 1 Playtesting (Part 1)
+
+According to the feedback, players knew where to go, however the players were split on the combat, while wishing for more puzzles.
+
+Issues with the map, such as bugs, getting out of the level were not present.
+
+One consistant feedback given for the puzzles was to add a platoforming segment, which could be combined with a puzzle segment, such as door to key, numberpads/lockpicking, and reuse of the pushing blocks, perhaps being good use of cover in the combat areas.
+
+<img width="804" height="655" alt="image" src="https://github.com/user-attachments/assets/cc358fc1-6f84-474b-8a82-e8cad3bc3df3" />
+
+<img width="784" height="1063" alt="image" src="https://github.com/user-attachments/assets/83cee4d1-aa74-4df6-ae90-4b12d886243b" />
