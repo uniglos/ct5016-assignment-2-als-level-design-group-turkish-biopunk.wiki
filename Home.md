@@ -57,7 +57,7 @@ The player sees The Blue Mosque from a distance, and their goal is to get throug
 # Level 1
 
 
-## Page 3: Level 1 Concept Breakdown
+## Page 1: Level 1 Concept Breakdown
 
 
 Based upon research on biopunk and third person narritive games, a lot of those types of games have a show dont tell philosphy, with enviromental storytelling often doing more of the work than any cutscenes and dialogue, even if the enviromental storytelling is more subtle, unless the player is purposfully invested and is going looking for that.
@@ -80,7 +80,7 @@ Here is a topdown view of the level that is still in progress, at the moment of 
 Some decorations, such as the overgrown plants wern't added due to time constraints, and the barriers were added as a way to work out the scalre of the player's height with objects and how high they can jump to interact with stuff before something is too tall, and are an additinoal way to guide the player, these will be removed.
 
 
-## Page 4: Level 1 Playtesting (Part 1)
+## Page 2: Level 1 Playtesting (Part 1)
 
 
 According to the feedback, players knew where to go, however the players were split on the combat, while wishing for more puzzles.
@@ -95,7 +95,7 @@ One consistant feedback given for the puzzles was to add a platoforming segment,
 
 After the playtest, A door to key puzzle was added at the end of the level, along with a couple pushable boxes for cover, this door to key puzzle helps raise a platform, which is done for the player to then leave the level and transition into the next one. The pushable boxes were added into the combat area as they not only act as cover, but the introduction to pushable boxes also acts as a learning thing the players do when starting the level, as they know they can push those boxes, and can use that to their advantage.
 
-## Page 5: Level 1 Playtesting (Part 2)
+## Page 3: Level 1 Playtesting (Part 2)
 
 According to the feedback, the main thing players wanted in the combat area was better cover, as at the moment the combat area is somewhat empty.
 
@@ -106,7 +106,7 @@ Issues with the map, such as bugs, getting out of the level were not present.
 <img width="789" height="553" alt="image" src="https://github.com/user-attachments/assets/ca5ba817-5c4a-4518-a23b-43a708a61ca5" />
 
 
-## Page 6: Level 1 Summary
+## Page 4: Level 1 Summary
 
 
 After the 2nd playtest, the combat area of the first level was heavily modified, with it now featuring a layout with houses, and the layout of this area of the map having a lot more level design in mind with the covers and the enemy patrol routes, so it is a lot less easy.
