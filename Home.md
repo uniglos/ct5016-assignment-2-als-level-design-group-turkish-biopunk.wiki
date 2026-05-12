@@ -54,6 +54,9 @@ The time of the day could be a cloudy/misty midday, helping set the creepy atmos
 The player sees The Blue Mosque from a distance, and their goal is to get through there, the player will go through alleyways that are not blocked off, and walking along vines/flesh to get elevation and walk on roofs due to being unable to progress on ground in some areas, and the correct way to go will be made clear by objects blocking some ways.
 
 
+# Level 1
+
+
 ## Page 3: Level 1 Concept Breakdown
 
 
@@ -115,3 +118,9 @@ Another addition added was a futher element to the puzzle area at the start, add
 <img width="1560" height="661" alt="image" src="https://github.com/user-attachments/assets/d8576804-0044-4c5c-ad9e-ce62c05268d3" />
 
 For the level design of the combat area, houses were done to help populate the area a lot, and the player also has some interesting part of elevation where they sometimes go inside the houses and up onto the second floors to progress, and in one of these houses, there are two doors which splits into two areas, with one being towards the exit of the level, and the other one progressing more, this is done so that the player knows where to go at the end, and done to help increase the play time of the level.
+
+
+# Level 2
+
+
+put ur stuff here :3
