@@ -103,7 +103,7 @@ Issues with the map, such as bugs, getting out of the level were not present.
 <img width="789" height="553" alt="image" src="https://github.com/user-attachments/assets/ca5ba817-5c4a-4518-a23b-43a708a61ca5" />
 
 
-## Page 5: Level 1 Summary
+## Page 6: Level 1 Summary
 
 
 After the 2nd playtest, the combat area of the first level was heavily modified, with it now featuring a layout with houses, and the layout of this area of the map having a lot more level design in mind with the covers and the enemy patrol routes, so it is a lot less easy.
