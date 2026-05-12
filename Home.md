@@ -1,5 +1,6 @@
 # Turkish Biopunk Game Design Document
 
+
 ## Page 1: Research
 
 
@@ -52,7 +53,9 @@ The time of the day could be a cloudy/misty midday, helping set the creepy atmos
 8.) What techniques are you going to use to direct the player around the level?
 The player sees The Blue Mosque from a distance, and their goal is to get through there, the player will go through alleyways that are not blocked off, and walking along vines/flesh to get elevation and walk on roofs due to being unable to progress on ground in some areas, and the correct way to go will be made clear by objects blocking some ways.
 
+
 ## Page 3: Level 1 Concept Breakdown
+
 
 Based upon research on biopunk and third person narritive games, a lot of those types of games have a show dont tell philosphy, with enviromental storytelling often doing more of the work than any cutscenes and dialogue, even if the enviromental storytelling is more subtle, unless the player is purposfully invested and is going looking for that.
 
@@ -73,7 +76,9 @@ Here is a topdown view of the level that is still in progress, at the moment of 
 
 Some decorations, such as the overgrown plants wern't added due to time constraints, and the barriers were added as a way to work out the scalre of the player's height with objects and how high they can jump to interact with stuff before something is too tall, and are an additinoal way to guide the player, these will be removed.
 
+
 ## Page 4: Level 1 Playtesting (Part 1)
+
 
 According to the feedback, players knew where to go, however the players were split on the combat, while wishing for more puzzles.
 
@@ -84,3 +89,29 @@ One consistant feedback given for the puzzles was to add a platoforming segment,
 <img width="804" height="655" alt="image" src="https://github.com/user-attachments/assets/cc358fc1-6f84-474b-8a82-e8cad3bc3df3" />
 
 <img width="784" height="1063" alt="image" src="https://github.com/user-attachments/assets/83cee4d1-aa74-4df6-ae90-4b12d886243b" />
+
+After the playtest, A door to key puzzle was added at the end of the level, along with a couple pushable boxes for cover, this door to key puzzle helps raise a platform, which is done for the player to then leave the level and transition into the next one. The pushable boxes were added into the combat area as they not only act as cover, but the introduction to pushable boxes also acts as a learning thing the players do when starting the level, as they know they can push those boxes, and can use that to their advantage.
+
+## Page 5: Level 1 Playtesting (Part 2)
+
+According to the feedback, the main thing players wanted in the combat area was better cover, as at the moment the combat area is somewhat empty.
+
+Issues with the map, such as bugs, getting out of the level were not present.
+
+<img width="781" height="863" alt="image" src="https://github.com/user-attachments/assets/c6099786-9e08-4e4f-bf21-cd15028d269d" />
+
+<img width="789" height="553" alt="image" src="https://github.com/user-attachments/assets/ca5ba817-5c4a-4518-a23b-43a708a61ca5" />
+
+
+## Page 5: Level 1 Summary
+
+
+After the 2nd playtest, the combat area of the first level was heavily modified, with it now featuring a layout with houses, and the layout of this area of the map having a lot more level design in mind with the covers and the enemy patrol routes, so it is a lot less easy.
+
+Assets relating more to enviromental storytelling were added, this being a wall to block off the players and helo with the level design, and this is themed more towards the biopunk genre used in the level, and there was also a tree added, this being a key thing for players to look for with collectables such as keys, health and ammo, with the players looking around corners and seeing that tree, they know they have been rewarded for looking around.
+
+Another addition added was a futher element to the puzzle area at the start, adding another pushable box and a key to platform at the start of the level, this was done to add more moveable boxes, and to the same technique as before where the players learn about the moveable platform with the key at the start of the level, so they are aware of this puzzle mechanic and know what to do when they encounter it again towards the end of the level.
+
+<img width="1560" height="661" alt="image" src="https://github.com/user-attachments/assets/d8576804-0044-4c5c-ad9e-ce62c05268d3" />
+
+For the level design of the combat area, houses were done to help populate the area a lot, and the player also has some interesting part of elevation where they sometimes go inside the houses and up onto the second floors to progress, and in one of these houses, there are two doors which splits into two areas, with one being towards the exit of the level, and the other one progressing more, this is done so that the player knows where to go at the end, and done to help increase the play time of the level.
