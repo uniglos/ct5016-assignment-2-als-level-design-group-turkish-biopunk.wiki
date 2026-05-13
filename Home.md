@@ -179,4 +179,20 @@ For the level design of the combat area, houses were done to help populate the a
 # Level 2
 
 
-put ur stuff here :3
+## Concept
+
+Level 2 was originally forgotten about, there was no level 2 for the first playtest. After which, Jamie begun work on it. There are no node maps. 
+
+Inspired by the vistas that Returnal and Dead Space put the player in, highlighting the player's objective, the entire structure will be surrounding the player's primary objective, that would be visible from the moment the player loads in.. The objective itself would be a power-up that the good hivemind would give the player; the player would go through a series of rooms, from parkour to combat, using this new ability, with the final room being the level end.
+
+As the country these levels are based off, this level is based in a ruined Istanbul, specifically inside the 'Hagia Sophia Grand Mosque.' It's crumbling and in ruins, slowly being taken over by the bad hivemind. While the good one tries to defend itself and calling for the player's help. The player will start from the top of the main building and work their way down. Almost similar to games to descend a dungeon.
+
+The first floor will open with the player immediately being able to identify their objective and where to go. It will have the most firefights, as they just came from a puzzle and a parkour section from the first level. As the player goes through, they will see the ruins and be able to look down to the next floor. 
+
+<img width="2488" height="1298" alt="2nd lv 1st floor" src="https://github.com/user-attachments/assets/8b740f7e-4427-4d0c-9327-ab60068bb543" />
+
+The second floor will have fewer enemies, being more stealthy should the player choose, along with a puzzle; the platform and key mechanic. The key will be hidden near the start of floor two, while the platform will necessary to raise to progress. 
+
+<img width="2492" height="1997" alt="2nd lv 2nd floor + colour" src="https://github.com/user-attachments/assets/6e8d8d00-5532-4ed3-813e-b55a64203cdc" />
+
+To serve as objective markers, these emissive materials were made. Acting as guidance for the player, as level two's key is hidden. Further, these red spheres served as the bad hivemind, slowly taking over the Grand Mosque. Getting more and more prominent as the player descends. 
