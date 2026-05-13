@@ -3,6 +3,7 @@
 
 ## Page 1: Research
 
+### Biopunk
 
 When researching biopunk, it has been found that the genre is similar to cyberpunk, with corrupt governments working along with bad corporations to misuse bioengineering, but instead of cyberpunk where you replace body parts with machines that can be hacked and outdated and fail, this in biopunk is replaced with constantly evolving and genetically perfect duplicates.
 
@@ -16,6 +17,31 @@ Examples of games or franchises that don’t particularly stick to the genre of 
 
 Biopunk uses topics such as cloning and pandemics to explore deeper topics such as ethics, humanism and identity, and the world of biopunk as where your limbs could be retained and kept perfectly replicated as if they were brand new, but are able to be turned into a wall of unknown flesh is not something out of the question, as the great big bad of biopunk, either authority figure or a huge scary gross genetically engineered monster, they could turn you into a product of use in a biopunk world, this is something that could be shown in the game, with someone’s body being one of the main things you operate on in the game, their body could be like a big tree or a tall building, but somewhere you would be able to tell that they were once human.
 
+### Dead Space - pier research
+
+The following witing was written by Alex, while he watched Jamie play. Jamie made his own observations that Alex wrote down.
+
+Mostly small, enclosed spaces with little, large open spaces, the open spaces taking longer to get through but not as cramped as the closed spaces, the small spaces are somewhat maze like, but are guided to where you should go, with you being rewarded with either items, story or environmental storytelling. There is quite a lot of doubling back to places that you have already been to.
+
+Some areas with a lot more combat taking place are designed to be able to loop around so the player can manoeuvre around the enemies and not get damaged.
+
+Has a tram which acts as fast travel, this is somewhat uncommon around the level but due to this, it helps fit the game and the vibes.
+
+Very story rich, with either following or talking to people or listening to the plot, while the player is talking to a character, the game doesn't allow the player to progress, giving the player somewhat of a safe space and making it a bit easier, relieving tension by a small, yet notable amount.
+
+The game has no UI, your health and ‘stasis’ ammo is shown on your backpack on your character, and ammo for your gun doesn't show unless you zoom in with it.
+
+Quite a lot of decoration with props around the area, with some quite subtle environmental storytelling, while others are less subtle and directly tell the player what to do e.g. “cut off their limbs”
+
+Save points throughout the level.
+
+The game seems to have no music, and not even any musical ambience, the game is mostly silence with sound effects, only real ambience is the player’s breathing, footsteps or mechanical noises throughout the ship. Music only really kicks in when there are enemies about, with being dramatic strings or other similar sudden dark orchestral pieces.
+
+Enemies seem to be quite scripted and somewhat predictable, with only really showing up while you are doing something important or after you have started to activate something, and the player has some safe spaces from the AI of the enemies while in benches, with the player being unable to be attacked. Only a couple enemies outside of these areas and in the main hallways, enemies are either on their own or in groups together. The player can be given a quick time event if an enemy grabs them to get them off.
+
+A couple light puzzle elements, while not being anything too difficult, mostly exist to help create tension for the player.
+
+Later, the game gives the player more content and becoming less stale by introducing new mechanics, in this case this is zero gravity, including fighting an enemy in zero gravity, and having to watch your oxygen levels, making it become more of a race against time.
 
 ## Page 2: Level Design Questions
 
