@@ -17,6 +17,8 @@ Examples of games or franchises that don’t particularly stick to the genre of 
 
 Biopunk uses topics such as cloning and pandemics to explore deeper topics such as ethics, humanism and identity, and the world of biopunk as where your limbs could be retained and kept perfectly replicated as if they were brand new, but are able to be turned into a wall of unknown flesh is not something out of the question, as the great big bad of biopunk, either authority figure or a huge scary gross genetically engineered monster, they could turn you into a product of use in a biopunk world, this is something that could be shown in the game, with someone’s body being one of the main things you operate on in the game, their body could be like a big tree or a tall building, but somewhere you would be able to tell that they were once human.
 
+<img width="1921" height="1081" alt="image" src="https://github.com/user-attachments/assets/573eca7c-50a6-4d6d-8267-aac7f3e85827" />
+
 ### Dead Space - pier research
 
 The following witing was written by Alex, while he watched Jamie play. Jamie made his own observations that Alex wrote down.
