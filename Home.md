@@ -3,6 +3,7 @@
 
 ## Page 1: Research
 
+
 ### Biopunk
 
 When researching biopunk, it has been found that the genre is similar to cyberpunk, with corrupt governments working along with bad corporations to misuse bioengineering, but instead of cyberpunk where you replace body parts with machines that can be hacked and outdated and fail, this in biopunk is replaced with constantly evolving and genetically perfect duplicates.
@@ -19,7 +20,7 @@ Biopunk uses topics such as cloning and pandemics to explore deeper topics such 
 
 <img width="1921" height="1081" alt="image" src="https://github.com/user-attachments/assets/573eca7c-50a6-4d6d-8267-aac7f3e85827" />
 
-### Dead Space - pier research
+### Dead Space - Pier Research
 
 The following witing was written by Alex, while he watched Jamie play. Jamie made his own observations that Alex wrote down.
 
@@ -44,6 +45,33 @@ Enemies seem to be quite scripted and somewhat predictable, with only really sho
 A couple light puzzle elements, while not being anything too difficult, mostly exist to help create tension for the player.
 
 Later, the game gives the player more content and becoming less stale by introducing new mechanics, in this case this is zero gravity, including fighting an enemy in zero gravity, and having to watch your oxygen levels, making it become more of a race against time.
+
+<img width="1613" height="1080" alt="image" src="https://github.com/user-attachments/assets/996e4357-e669-4cdb-9dc8-a01e5f851206" />
+
+### Titanfall 2 - Alex
+
+Titanfall 2 is a somewhat fast paced movement shooter, and the level that will be reviewed is called effect and cause.
+The overall level design is somewhat enclosed spaces, with a lot of the environment and building placements being helpful for either cover or traversal, any downtime that happens in the level is usually for story or pacing reasons, and it works in the game’s favour so that the player isn’t just mindlessly shooting, as that’s not what the game is going for and is more story rich with engaging gameplay and puzzles throughout all the levels.
+One thing that happens during the level effect and cause is that it is the first time in the whole game that a flashback sequence really happens and is used to show how the office used to look with it being all clean and maintained, which contrasts against the office’s current present look, and the audience can understand that in the game, you are playing with some sort of time travel, and time travel is used to show different eras of enemies, and is also used to help get around obstacles caused in the present. The level is quite open-ended, and the first time the player plays it, it might take them some time to go through it and discover stuff, with combat somewhat taking a backseat for world building and exploration at the start.
+When the level finally introduces combat, the first enemies are more like slow zombies compared to the combat of the rest of the game, creating a more tense moment for this moment in the level. Later however, when you’re in combat and you have the full time travel mechanic, guards in the past will see you jump back and forth, and while you are in the past, you can actually hear their confused reactions to what you are doing, which is gives the player a very cool feeling and power trip. Whenever you jump timelines, you will see a glow of where the guards used to be or where they are currently are, frozen in place, and when you jump back to that time, they will unfreeze and react to where you have now moved to. The time travel gimmick is then removed after playing the level, which works in the level’s favour as it helps it feel more unique in the whole game, and creates an iconic memory for the player, and helps with replayability for the level.
+
+<img width="1914" height="536" alt="image" src="https://github.com/user-attachments/assets/52f9f954-bca4-4598-8f40-2dfdac5c8d6e" />
+
+### Returnal - Jamie
+
+Returnal (2021) is a fast-paced, third person shooter, psychological horror rogue-like, developed by Housemarque and published by Sony Interactive Entertainment. 
+The game follows a pilot named Selene (the player character) that crashed on a planet known as ‘Atropos,’ with alien fauna as the common enemy. The player’s goal is to follow the signal that led to the crash and get back to Earth. When the player dies, they are returned to the very beginning of the game, with only a few of the gear they acquired. (With only a few consumable items stopping this).
+The ‘biomes,’ are Returnal’s levels, with each biome introducing a new opponent, and reusing some old opponents. Furthermore, to gain access to a new biome, the player must defeat the boss opponent of the previous biome. For instance, the ‘Overgrown Ruins’ biome, has a boss known as ‘Phrike,’ defeating it allows the player to ascend to the ‘Crimson Wastes.’
+Moreover, the biomes are separated into different rooms, most of which are combat challenges, some being: A horde of opponents, a wave by wave of opponents, or a sub-boss. However, there are also reward rooms or lore rooms, which act as a way to calm the player from the intensity. The former is presented as a shop where the player can ‘fabricate’ consumables with the currency dropped by opponents; this can also be just a chest room. The latter will be a room to collect ‘data logs’ which can be found throughout the biomes, though this room allows the story and lore to grow with the action. 
+Continuing on from the reward rooms, the contents of the rooms are not exclusive to these rooms. They may also be found in the combat arenas; to a much lesser extent. Despite the chests and other items meaning to give rewards to the player, some may actually hinder the player as cost, as Returnal has a mechanic known as ‘malignancy.’ This acts as a corruption on some items or consumables, causing a ‘malfunction,’ which acts as a debuff to the player. The item will still give the benefit, but the player has to weigh if that cost is worth it. Nevertheless, the malfunction isn’t guaranteed, and most items that have malignancy can be ‘purified’ of the condition. This is done via challenges after acquiring, (e.g. Acquire two artefacts), or by ‘Ether,’ a permanent consumable that will purify before acquiring the item.
+Complementary to the malignancy mechanic, there are ‘parasites,’ these cannot be purified, and may only be removed by the item’s own conditions, by a certain device the player can find, or death. These parasites will still give the player a benefit, but at a heavy cost. For example, ‘Deathspinner’ allows the player to regain health upon elimination of an opponent, yet, it will be paired with a negative; ‘Slimy’ which worsens any future malfunction.
+
+Played and researched by Jamie, extra information in the link below.
+
+Fandom.com. (2026). Returnal Wiki. [online] Available at: [https://returnal.fandom.com/wiki/Returnal_Wiki](https://returnal.fandom.com/wiki/Returnal_Wiki%20)
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ac64c7d8-1c99-43c1-a8f7-f5c0c6341398" />
+
 
 ## Page 2: Level Design Questions
 
