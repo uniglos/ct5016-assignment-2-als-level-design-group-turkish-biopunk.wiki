@@ -196,3 +196,6 @@ The second floor will have fewer enemies, being more stealthy should the player 
 <img width="2492" height="1997" alt="2nd lv 2nd floor + colour" src="https://github.com/user-attachments/assets/6e8d8d00-5532-4ed3-813e-b55a64203cdc" />
 
 To serve as objective markers, these emissive materials were made. Acting as guidance for the player, as level two's key is hidden. Further, these red spheres served as the bad hivemind, slowly taking over the Grand Mosque. Getting more and more prominent as the player descends. 
+
+### Playtest 2
+
