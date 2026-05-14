@@ -197,7 +197,7 @@ The second floor will have fewer enemies, being more stealthy should the player 
 
 To serve as objective markers, these emissive materials were made. Acting as guidance for the player, as level two's key is hidden. Further, these red spheres served as the bad hivemind, slowly taking over the Grand Mosque. Getting more and more prominent as the player descends. 
 
-### Playtest 2
+## Playtest 2
 
 As this would be the level's only chance for feedback, the basics had to be covered first. From the concept of the level to amount of enemies. 
 
@@ -231,5 +231,24 @@ Furthermore, one player was able to climb the red blobs, despite Jamie not being
 <img width="735" height="348" alt="image" src="https://github.com/user-attachments/assets/f54002aa-10a9-4bbd-83e7-2bbd0b9d7f5c" />
 
 Overall, most players enjoyed the level so far. With some aspects of it needing to be improved.
+ 
+## Level 2 Summary
 
-* 
+With the second playtest over, the feedback was immediately addressed for the key and platform. A model was made specifically for the key inside Blender and applied to the key blueprints with a yellow emissive material. on the edge of the platform it lays on, so the player can see it as they walk by or backtrack. 
+
+<img width="1352" height="1177" alt="Key_2" src="https://github.com/user-attachments/assets/0ed1a907-ccf0-4956-a8f8-54c4289e1a03" />
+
+
+The level itself saw significant strides, with cover being added to floor two to make stealth a more viable option for the player. But more so, the final floor, floor 4 was given the most attention, due to the fact that this is where the player would get their power up. After some time, Jamie decided that a dash would be the most appropriate, it's basic, yet allows for more manoeuvrability and choice to the player. Alex agreed with the dash. 
+
+The dash would work by pressing 'B,' moving the player at a brief, fast pace. Moreso, a pickup blueprint was made so that the player would have to make it to the objective first before they were able to dash. Though these were successfully implemented, destructible walls were added, these could only be destroyed by the player dashing.
+
+Continuing on, after the dash was made, floor 4 was constructed. 5 chambers, each (other than 1st) resembling a different challenge.
+
+1. Obtaining the dash and first using it
+2. Parkour
+3. Running and dashing away from enemy gunfire
+4. A mix of 2 and 3.
+5. Dashing through a large sewer tunnel
+
+Each chamber is slightly different beginning from two, where the 'good' hivemind resides. Three is where a substantial amount of the 'bad' hivemind is, haven taken over the entire chamber. Four, is where a part of the 'bad' hivemind is being contained. But it is breaking out. Five, is mostly uninfected, with the good hivemind lighting the player's way out through the sewer tunnel. 
