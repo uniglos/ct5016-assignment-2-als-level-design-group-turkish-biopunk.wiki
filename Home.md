@@ -199,3 +199,37 @@ To serve as objective markers, these emissive materials were made. Acting as gui
 
 ### Playtest 2
 
+As this would be the level's only chance for feedback, the basics had to be covered first. From the concept of the level to amount of enemies. 
+
+
+<img width="536" height="320" alt="image" src="https://github.com/user-attachments/assets/5ebd6111-51e9-447d-825f-a5b000e31eab" />
+
+<img width="603" height="653" alt="image" src="https://github.com/user-attachments/assets/e55014f9-ddd2-44cf-b3b1-113f8ef60b3b" />
+
+With 4/5 players finding the crimson blobs to be a good sign of infection, and 2/3 players seeing them as objective markers, it was a good start to the level. Despite this, a player later on in the feedback form described the red blobs to look more like molten rock because of the glow. 
+
+
+<img width="752" height="450" alt="image" src="https://github.com/user-attachments/assets/0d6efd3d-762d-4cd1-b930-786c2ef96125" />
+
+<img width="597" height="636" alt="image" src="https://github.com/user-attachments/assets/358bda47-e107-4309-a122-fea917f1f385" />
+
+As most players found both floors to have a fair amount of enemies, nothing would be changed in terms of opponents on these floors.
+
+
+<img width="757" height="817" alt="image" src="https://github.com/user-attachments/assets/47e16d80-c963-4756-9fb1-b7832a8a99c3" />
+
+Most players didn't realise there was a key that could raise the platform. Despite the use of it in the first level. Knowing this, multiple things would have to change, such as:
+
+* A dedicated model for the key
+* Make the key stand out in someway, an emissive material may help
+* Text resembling the player's thoughts could clue the player into needing a key
+* Add more markers as to where the key is
+
+Furthermore, one player was able to climb the red blobs, despite Jamie not being able to himself in his own testing. So a blocking volume will be placed to stop that from happening again.
+
+
+<img width="735" height="348" alt="image" src="https://github.com/user-attachments/assets/f54002aa-10a9-4bbd-83e7-2bbd0b9d7f5c" />
+
+Overall, most players enjoyed the level so far. With some aspects of it needing to be improved.
+
+* 
