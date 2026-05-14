@@ -252,3 +252,13 @@ Continuing on, after the dash was made, floor 4 was constructed. 5 chambers, eac
 5. Dashing through a large sewer tunnel
 
 Each chamber is slightly different beginning from two, where the 'good' hivemind resides. Three is where a substantial amount of the 'bad' hivemind is, haven taken over the entire chamber. Four, is where a part of the 'bad' hivemind is being contained. But it is breaking out. Five, is mostly uninfected, with the good hivemind lighting the player's way out through the sewer tunnel. 
+
+For the transition from floor three to four, this is where most of the combat would be. A large cylindrical room in the middle, directly above chamber 1 of floor 4. The player has supplies just outside of the room before they enter the firefight. After this, it leads directly to chamber 1 of floor 4, rewarding the player and continuing on with the next set of challenges. 
+
+To address more of the feedback from the playtest; blueprints were made of small emissive spheres that have a point light, these would be both sources of light and objective markers. The red blobs were changed to have a material with half of the emissive effect. Still acting as signs of infection, but not as bright.
+
+<img width="2107" height="1845" alt="Final SS 1" src="https://github.com/user-attachments/assets/24a490c9-19b3-4c5f-80a4-6e18f468845d" />
+<img width="2100" height="1837" alt="Final SS 3" src="https://github.com/user-attachments/assets/5d5fda8f-15ae-48c5-b2aa-743cf23f1ec4" />
+<img width="2095" height="1842" alt="Final SS 2" src="https://github.com/user-attachments/assets/e8126b5f-4389-4403-9188-bbd3a0be6da3" />
+
+Finally, a volumetric fog was added so the player would have a harder time seeing what was below them on floor two, and the lights were adjusted accordingly so the player could still make them out.
