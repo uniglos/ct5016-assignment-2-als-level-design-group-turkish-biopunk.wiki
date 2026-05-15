@@ -77,31 +77,31 @@ Fandom.com. (2026). Returnal Wiki. [online] Available at: [https://returnal.fand
 
 
 1.) What type of game is this map for?
-The game is going to be focused around the city of Istanbul in a horror setting of biopunk with body horror and humans becoming gentically modified messes.
+The game is going to be focused around the city of Istanbul in a horror setting of biopunk with body horror. However, it's a twist of robots becoming more human, infecting themselves with organic parts that give them certain powers.
 
 2.) Explain the story behind the map? Why is the player here? What is the place/environment? What happened to the place before the player entered the environment?
-The map takes place in the future, but not too much of a distant future so the genre dosn't become a cross or more like a different genre, the player is there because they are one of the last remaining normal people, but even their body is starting to change and their body is becoming somewhat infected with viruses and they are forced to use them in order to progress.
+The map takes place in the future, after most, if not all of humanity is wiped out. The last remnants of them being their cities. The player is a regular, fully cybernetic robot, with no organic parts. Until he explores outside of the gate of his city for the first time, leading him to find the two hiveminds at war.
 
 2a.) How do you plan to get this message across to the player?
 The city will have a layout so that the player knows what places to go, and with some areas having dangerous people/creatures, so the player is motivated to see what is forward.
 
 3.) What is the objective / goal of the map?
-The eye of the storm of virus came from Istanbul, so the player must progress to go inside The Blue Mosque and be able to cure themselves and start to cure the world, the player wont go inside the building in the game, but it will be showcased that going inside is the main goal and the end of the game.
+The goal is for the player to become strong enough to beat the evil hivemind, and find out if the blue hivemind really does mean to help them.
 
 4.) What interactions will there be in the level?
-There will be some stealth areas where the player has to avoid horrifying creatures that used to be human, and if possible, the player will interact with some building that used to be a human via using the player's developing virus in order to open an area.
+There will be some stealth areas where the player has to avoid horrifying creatures that used to be normal robots, now an organic mess.
 
 5.) Have you started collecting reference of what you want the environment to look like? Give detail and definition.
-The game will go for a more overgrown look to turkey, while having some buildings that are more dark and like a dead tree, with lighting either being bright orange or light green and the city of Istanbul is still slightly recognisable but has the horror aspects of biopunk.
+The game will go for a more overgrown look to Turkey, while having some buildings that are more dark and like a dead tree, with lighting either being bright orange or light green and the city of Istanbul is still slightly recognisable but has the horror aspects of biopunk. Further, some areas will be ruined, almost post-apocalyptic 
 
 5a.) Describe what you want to portray in terms of the feel of the map and atmosphere.
 The game will feel bleak and very gross, much like in terms of dark fantasy, with some inspiration being pulled from alien.
 
 5b.) How will you create an interesting puzzle in this environment? What are you taking inspiration from for puzzle design?
-The puzzle could be more on how you get around the creatures safley while being unable to use any weapons of your own, however if possible, there will be one area that is blocked off until the player finds out how to unblock it, and they have to work out that they have to interact with a genetically modified human corpse as a way to progress, as this would be a good way to show horror and make the player feel uncomfortable.
+The puzzle could be more on how you get around the creatures safely while being unable to use any weapons of your own, however, there could be various key mechanics within the levels that the player has to collect before they progress.
 
 6.) How are you going to give the premade rewards to the player in the map? Be specific and explain how they will relate to the players upcoming task
-At some point in the game, the player's virus is increased and they get some enhancement on their body that allows them to interact with the world more, while not exactly a nice reward, it will show that the player has progressed.
+At some point in the game, the player's virus/organic parts become more powerful and they get some enhancement on their body that allows them to interact with the world more, while not exactly a nice reward, it will show that the player has progressed.
 
 7.) What is the time of day in the map? How does this effect game play?
 The time of the day could be a cloudy/misty midday, helping set the creepy atmosphere, however the weather wont effect gameplay much.
